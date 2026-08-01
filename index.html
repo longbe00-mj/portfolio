@@ -199,12 +199,17 @@
   }
   .skill-grid span:hover{ border-color:var(--cyan); color:var(--cyan);}
 
-  footer{ padding:80px 0 60px; text-align:center;}
-  footer .big{ font-size:clamp(1.6rem,4vw,2.4rem); font-weight:800; margin-bottom:18px;}
-  footer .contact{ display:flex; justify-content:center; gap:26px; flex-wrap:wrap; color:var(--text-dim); font-size:.9rem; font-family:'IBM Plex Mono';}
-  footer .contact a{ color:var(--text-dim); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:2px;}
-  footer .contact a:hover{ color:var(--cyan); border-color:var(--cyan);}
-  footer .fin{ margin-top:50px; font-size:.7rem; color:var(--text-faint,#465872); letter-spacing:.1em;}
+  footer{ padding:56px 0 36px; text-align:left; border-top:1px solid var(--line); margin-top:20px;}
+  .footer-grid{ display:grid; grid-template-columns:1.2fr 1fr 1fr; gap:30px; padding-bottom:28px; border-bottom:1px solid var(--line);}
+  @media (max-width:760px){ .footer-grid{ grid-template-columns:1fr; gap:22px;} }
+  .footer-name{ font-size:1.5rem; font-weight:800; color:var(--text);}
+  .footer-role{ font-size:.82rem; color:var(--cyan); margin-top:6px;}
+  .footer-label{ font-family:'IBM Plex Mono'; font-size:.66rem; letter-spacing:.14em; color:var(--text-dim); text-transform:uppercase; margin-bottom:6px;}
+  .footer-value{ font-size:.88rem; color:var(--text); display:block; margin-bottom:14px;}
+  .footer-value:last-child{ margin-bottom:0;}
+  a.footer-value{ color:var(--cyan); text-decoration:none;}
+  a.footer-value:hover{ text-decoration:underline;}
+  footer .fin{ margin-top:22px; font-size:.7rem; color:var(--text-faint,#465872); letter-spacing:.1em; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
 
   ::selection{ background:var(--cyan); color:#03110f;}
 
@@ -1132,12 +1137,29 @@
   </section>
 
   <footer>
-    <div class="big reveal">더 나은 문제 정의를<br>찾고 있습니다.</div>
-    <div class="contact reveal">
-      <span>SEOUL / GYEONGGI, KOREA</span>
-      <a href="mailto:longbe00@gmail.com">longbe00@gmail.com</a>
+    <div class="eyebrow mono reveal">PROFILE / 인적사항</div>
+    <div class="footer-grid reveal">
+      <div>
+        <div class="footer-name">류재영</div>
+        <div class="footer-role">AI Platform CTO · Agent Architect</div>
+      </div>
+      <div>
+        <div class="footer-label">경력</div>
+        <div class="footer-value">18년 7개월 (2008.01 ~ 현재)</div>
+        <div class="footer-label">학력</div>
+        <div class="footer-value">한국항공대학교 컴퓨터공학과 학사</div>
+      </div>
+      <div>
+        <div class="footer-label">Contact</div>
+        <a class="footer-value" href="mailto:longbe00@gmail.com">longbe00@gmail.com</a>
+        <div class="footer-label">지역</div>
+        <div class="footer-value">경기 / 서울, 대한민국</div>
+      </div>
     </div>
-    <div class="fin mono">DOSSIER — LAST REVISED 2026.08</div>
+    <div class="fin mono">
+      <span>© RYU JAEYOUNG</span>
+      <span>DOSSIER — LAST REVISED 2026.08</span>
+    </div>
   </footer>
 
 </div>
